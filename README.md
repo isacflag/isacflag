@@ -1,69 +1,61 @@
 # Hi, I'm Isac Bandeira 👋
 
-### Administrative & Financial Operations Professional | Full Stack Developer in Training
+### Financial Operations Professional transitioning into Software Development
 
-I am building a career in software development by connecting technical skills with problems I already understand from the real world: accounts receivable, service workflows, operational controls, and small-business management.
+I build automations and internal systems for real operational problems. My background in finance, accounts receivable, reconciliation, customer service, and process control helps me translate business needs into practical, traceable software.
+
+## Featured project
+
+### [Financial Reconciliation Automation](https://github.com/isacflag/financial-reconciliation-automation)
+
+A Python application that automates reconciliation between DDA spreadsheets and financial reports exported from an ERP.
+
+- Auditable matching rules
+- Duplicate prevention
+- Manual-review workflow for uncertain cases
+- Automated tests and continuous integration
+- Fictional sample data for safe demonstration
+
+**Technologies:** Python, openpyxl, pdfplumber, unittest, and GitHub Actions.
 
 ## About me
 
-* 📍 Based in João Pessoa, Brazil
-* 💼 Background in administrative, financial, customer service, and after-sales operations
-* 🎓 Beginning a degree in Systems Analysis and Development in August 2026
-* 💻 Transitioning into Full Stack Development through practical and documented projects
-* 🎯 Focused on building useful systems instead of collecting disconnected tutorials
+- 📍 Based in João Pessoa, Brazil
+- 💼 Experience in financial, administrative, customer-service, and after-sales operations
+- 🎓 Building formal foundations in Systems Analysis and Development
+- 🎯 Interested in internal systems, process automation, dashboards, and operational software
+- 🌎 Improving my technical English and preparing for international opportunities
 
-## Learning roadmap
+## Current technical focus
 
-### Current foundations
-
-* HTML
-* CSS
-* JavaScript
-* Programming logic
-* Git and GitHub
-* SQL
-* Linux fundamentals
-
-### Development stack
-
-* **Frontend:** JavaScript, TypeScript, and React
-* **Backend:** Python, FastAPI, and REST APIs
-* **Database:** PostgreSQL
-* **Tools:** Git, GitHub, Docker, Linux, testing, and deployment
-* **Security:** authentication, authorization, API protection, audit logs, and secure development fundamentals
+- **Core:** JavaScript, TypeScript, React, Next.js, and Node.js
+- **Automation:** Python
+- **Data:** SQL and PostgreSQL
+- **Engineering:** REST APIs, Git, GitHub, automated testing, Docker fundamentals, and deployment
+- **Security:** authentication, authorization, audit logs, and secure-development fundamentals
 
 ## Project roadmap
 
-### 1. Accounts Receivable Management System
+### 1. Financial Reconciliation Automation — published
 
-A practical system for billing control, reconciliation, dashboards, alerts, and financial follow-up.
+Automation for reconciling DDA spreadsheets with ERP financial reports.
 
-### 2. Service Management System
+### 2. Accounts Receivable Management System — planned
+
+A web system for billing control, reconciliation, dashboards, alerts, and financial follow-up.
+
+### 3. Service Management System — planned
 
 A platform for customers, service orders, status tracking, operational workflows, and reporting.
 
-### 3. Secure Business Operations Platform
+### 4. Secure Business Operations Platform — planned
 
-A business application focused on authentication, authorization, two-factor authentication, audit logs, and data protection.
-
-> These projects are part of my development roadmap. Each repository will be published with documentation, a working version, and clear evidence of the problem it solves.
+A business application focused on authentication, authorization, audit logs, and data protection.
 
 ## How I work
 
 ```text
-Study → Build → Publish → Document → Improve
+Understand the process → Build → Test → Document → Publish → Improve
 ```
 
-My goal is simple: transform professional experience and technical learning into reliable software that solves real operational problems.
-
-## Current status
-
-* Building a solid foundation in web development
-* Preparing my first real portfolio projects
-* Improving my technical English
-* Open to learning, collaboration, and future junior opportunities
-
----
-
-Thanks for visiting. The work is just beginning — the repositories will show the progress.
-
+My goal is to combine operational experience with software engineering to create reliable solutions that reduce manual work and improve business visibility.
